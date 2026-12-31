@@ -1,0 +1,32 @@
+UNDANGAN PEBRIYANTIKA & ARIP  •  26 DAN 29 MARET 2027
+
+1  BUAT GOOGLE SHEET PRIBADI
+Buka https://sheets.new dan beri nama “Tamu Pebriyantika & Arip”. Gunakan spreadsheet kosong. Buka Extensions > Apps Script. Buka Tracking-Tamu.gs dari folder ini dengan Notepad. Salin seluruh isi untuk mengganti contoh kode di Code.gs. Simpan. Pilih fungsi siapkan di sebelah Run, klik Run dan izinkan akses jika setuju. Jangan menjalankan doPost secara manual. Muat ulang spreadsheet. Menu Undangan dan empat tab baru akan muncul. Zona waktu diatur ke WITA.
+
+2  DAPATKAN ALAMAT WEB APP
+Di Apps Script pilih Deploy > New deployment > Web app. Pilih Execute as Me dan Who has access Anyone agar tamu tanpa login bisa mengirim jawaban. Klik Deploy dan salin Web app URL yang berakhir /exec. Jangan memakai alamat spreadsheet atau /dev. Buka URL tersebut di jendela samaran. Seharusnya muncul {"ok":true}. Jika opsi Anyone tidak tersedia, gunakan akun yang mengizinkan akses publik. Spreadsheet tetap Restricted dan tidak perlu diterbitkan ke web.
+Jika kode berubah, perbarui melalui Deploy > Manage deployments > Edit > New version > Deploy agar URL yang sama tetap aktif.
+
+3  BUAT HALAMAN FINAL
+Buka Editor-Pebri-Arip.html di Chrome atau Edge dari folder hasil ekstraksi. Atur musik dan foto. Tempel URL /exec di bagian 06 Google Sheets. Klik Unduh index.html. Periksa nama unduhan, terutama jika berubah menjadi index (1).html. Gunakan nama persis index.html. Berkas index.html bawaan dalam ZIP adalah contoh tanpa koneksi. Ganti dengan hasil ekspor. Editor tidak menyimpan perubahan antarsesi.
+Lengkapi jam dan lokasi pawiwahan 26 Maret di bagian 02 editor sebelum mengekspor. Resepsi berlangsung pada 29 Maret pukul 15.00 WITA. Fitur kado bersifat opsional. Hanya unggah index.html setelah memeriksa semua data dan mendapat persetujuan kedua mempelai untuk membagikan informasi di situs publik. Halaman GitHub Pages ini tidak memakai kode akses. Jangan unggah berkas Excel, editor, atau daftar tamu.
+
+4  PUBLIKASIKAN KE GITHUB
+Masuk https://github.com/new dan buat repositori Public bernama pawiwahan-bali. Tambahkan README agar branch main tersedia. Buka repositori > Add file > Upload files. Unggah HANYA index.html hasil ekspor di direktori teratas dan pilih Commit changes. Jangan unggah ZIP, editor, script, atau data tamu.
+Buka Settings > Pages > Build and deployment. Pilih Deploy from a branch, main, / (root), lalu Save. Tunggu sampai tersedia Visit site. Contoh alamat https://username.github.io/pawiwahan-bali/ . Gunakan URL Visit site, bukan URL repositori. Jika 404, periksa branch, lokasi dan huruf kecil index.html, lalu lihat status Actions.
+Undangan, musik, foto, dan alamat acara akan tersedia secara publik. Gunakan hanya media yang boleh dibagikan. Untuk mengganti desain, unggah ulang index.html ke lokasi sama dan pertahankan URL /exec.
+
+5  TAMBAHKAN TAMU
+Tempel alamat situs di Pengaturan!B2, termasuk garis miring terakhir. Isi Tamu!A2 dan baris berikutnya, satu nama atau satu keluarga per baris. Contoh Ibu Sari & Keluarga. Pilih menu Undangan > Buat / perbarui tautan. Tautan pribadi muncul di B dan tautan pesan WhatsApp di C. Buka C dan pilih kontak yang tepat, lalu kirim sendiri. Centang D secara manual. Tidak ada pengiriman otomatis.
+Untuk menambah tamu, isi baris baru di A dan jalankan menu itu lagi. Tautan lama tetap menggunakan kode yang sama. Saat memperbaiki ejaan, bagikan ulang tautan baru karena nama disertakan dalam URL. Jangan mengurutkan satu kolom saja. Jika mengganti orang pada baris yang sama, pilih baris itu lalu Undangan > Ganti kode baris terpilih. Tautan lama tidak lagi dapat mencatat RSVP.
+
+6  UJI SEBELUM MEMBAGIKAN
+Buat satu tamu uji. Salin seluruh tautan B termasuk #to=...&t=... ke jendela samaran. Tekan Buka Undangan. Cek kolom E–G. Kirim Hadir dengan 3 orang. Tinjau H–L dan Ringkasan. Ubah menjadi Berhalangan hadir. Total orang harus kembali berkurang 3 dan jawaban lama tetap ada di Riwayat. Hapus seluruh baris uji di Tamu setelah selesai. Jika konfirmasi tidak masuk, periksa URL /exec dalam HTML, akses publik Web app, izin akun, serta Executions di Apps Script.
+Tautan umum tanpa kode tetap menampilkan acara. Saat Google Sheets diaktifkan, hanya tautan pribadi lengkap yang dapat mengirim RSVP. Pratinjau editor tidak memiliki kode pribadi. Tautan lama dengan ?to= hanya mengisi nama.
+
+CARA MEMBACA HASIL
+Tamu merangkum jawaban terbaru per kode. Ringkasan menghitung undangan dan jumlah orang secara terpisah. Riwayat menambahkan catatan baru saat ada pembukaan dan perubahan RSVP. “Dibuka” berarti penekanan tombol yang berhasil dicatat, umumnya sekali per tab/sesi, bukan bukti WhatsApp dibaca atau identitas seseorang. Gangguan internet atau pemblokiran browser bisa membuat pembukaan tidak tercatat. Jika tautan diteruskan, penerima lain dapat memperbarui jawaban atas kode itu. Jaga kerahasiaan tautan pribadi. Siapa pun yang dapat membuka sheet dapat melihat data dan riwayat. Ucapan tidak dipajang untuk tamu lain.
+
+Dokumentasi
+https://developers.google.com/apps-script/guides/web
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
